@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 700px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(royalblue, skyblue);  
+    border-radius: 50px;    
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.container input{
+    height: 36px;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+}
+.container button{
+    height: 36px;
+    min-width: 40px;
+    width: auto;
+    padding: 0 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+button:hover{
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+h1{
+    margin: 10px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #fff;
+    background: linear-gradient(90deg, #005bea 0%,blue 100%);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.sub{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    margin: 20px;
+}
+.sub form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.sub-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.sub-container img{
+    width:30px;
+    height: 30px;
+}
+p{
+    margin-top: 10px;
+}   
+#blurry-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px); 
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  color: rgb(10, 10, 10);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
+  animation: fadeInCard 1.2s ease;
+}
+
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.video-background video {
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+}

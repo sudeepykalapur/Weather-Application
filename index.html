@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+<body>
+    <div class="video-background">
+        <video autoplay muted loop playsinline>
+        <source src="cloud.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+         <div class="overlay"></div>
+    </div>
+    <div class="container" id="blurry-card">
+        <h1>Weather App</h1>
+        <div class="sub">
+            <form onsubmit="getData(event)">
+                <input id="input" type="text" placeholder="Enter City Name">
+                <button class="btn"><i class="ri-search-line"></i></button>
+            </form>
+        </div>
+        <div class="sub">
+            <div class="sub-container">
+                <h3>Country Name</h3>
+                <p id="countryname">&mdash;</p>
+            </div>   
+            <div class="sub-container">
+                <h3>State Name</h3>
+                <p id="statename">&mdash;</p>
+            </div>
+            <div class="sub-container">
+                <h3>City Name</h3>
+                <p id="cityname">&mdash;</p>
+            </div>
+           
+        </div>
+        <div class="sub">
+            <div class="sub-container">
+                <h3>Humidity</h3>
+                <p id="humidity">&mdash;</p>
+            </div>
+            <div class="sub-container">
+                <h3>Wind Speed</h3>
+                <p id="windspeed">&mdash;</p>
+            </div>
+            <div class="sub-container">
+                <h3>Temperature</h3>
+                <p id="temperature">&mdash;</p>
+            </div>
+            <div class="sub-container">
+                <img id="logo" src="" alt="icon">
+                <p id="weatherstatus">&mdash;</p>
+            </div>
+        </div>
+    </div>    
+    <script src="script.js"></script>
+</body>
+</html>
